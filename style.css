@@ -1,0 +1,14 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  color: darkblue;
+}
+
+.highlight {
+  color: white;
+  background: darkgreen;
+  padding: 5px;
+}
